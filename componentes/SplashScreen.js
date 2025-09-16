@@ -1,0 +1,35 @@
+import React from 'react';
+import { View, Image, ActivityIndicator, StyleSheet } from 'react-native';
+
+const SplashScreen = () => {
+  return (
+    <View style={styles.splashContainer}>
+      <Image
+        source={{
+      uri: 'https://th.bing.com/th/id/OIP.mdQNJIR3L9a-U7yk4X7QdwHaEK?rs=1&pid=ImgDetMain',
+        }}
+        style={styles.splashImage}
+      />
+      <ActivityIndicator size="large" color="#0000ff" style={styles.loader} />
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  splashContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#fff',
+  },
+  splashImage: {
+    width: 150,
+    height: 150,
+    marginBottom: 20,
+  },
+  loader: {
+    marginTop: 20,
+  },
+});
+
+export default SplashScreen;
